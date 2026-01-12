@@ -1,0 +1,64 @@
+@use "../variables" as *;
+@use "./buttons-window";
+@use "./scroll";
+@use "./button-description";
+
+.window {
+  width: 90%;
+  max-width: $win-max-width;
+  min-width: $win-min-width;
+  min-height: $win-min-height;
+  display: flex;
+  flex-direction: column;
+  padding: 0 10px 10px 10px;
+  background: linear-gradient(
+    30deg,
+    rgba($win-blue-1, 0.2) 0%,
+    rgba($win-blue-2, 0.2) 21%,
+    rgba($win-blue-3, 0.2) 28%,
+    rgba($win-blue-4, 0.2) 34%,
+    rgba($win-blue-5, 0.2) 60%,
+    rgba($win-blue-4, 0.2) 70%,
+    rgba($win-blue-1, 0.2) 100%
+  );
+  border-radius: 4px;
+  box-shadow:
+    inset 0 0 5px $win-glow,
+    0 0 2px $win-border;
+  box-sizing: border-box;
+}
+
+.content-container {
+  width: 100%;
+  height: 100%;
+  flex-grow: 1;
+  overflow-y: auto;
+  background-color: $win-content-bg;
+  box-sizing: border-box;
+  padding: 15px;
+  border: 1px solid $win-border-grey;
+}
+
+.grid-display {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 870px) {
+  .window {
+    height: $win-mobile-height;
+  }
+
+  .grid-display {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+  }
+}

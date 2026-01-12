@@ -1,0 +1,149 @@
+// --- CARBON BUTTON ---
+$cb-main-color: #474747 !default;
+$cb-mid-top: #212121 !default;
+$cb-mid-bottom: #000000 !default;
+
+$cb-shadow-light: #656565 !default;
+$cb-shadow-dark: #131313 !default;
+
+$cb-width: 100px !default;
+$cb-height: 60px !default;
+$cb-radius: 10px !default;
+$cb-text-color: #ffffff !default;
+
+// --- GLOSSY BUTTON ---
+$gl-top-color: #00aa00 !default;
+$gl-bottom-color: #90ee90 !default;
+
+$gl-gloss-top: #ffffff !default;
+$gl-gloss-bottom: #ffffff !default;
+
+$gl-shadow: #333333 !default;
+
+$gl-width: 100px !default;
+$gl-height: 60px !default;
+$gl-radius: 3px !default;
+$gl-gloss-radius: 2px !default;
+$gl-text-color: #ffffff !default;
+
+// --- WII BUTTON ---
+$wii-bg-color: #d2dedf !default;
+$wii-border-color: #4ed0ed !default;
+
+$wii-shadow-inner: #747474 !default;
+$wii-shadow-outer: #333333 !default;
+
+$wii-gloss-top: #ffffff !default;
+$wii-gloss-bottom: #ffffff !default;
+
+$wii-height: 50px !default;
+$wii-width: 140px !default;
+$wii-radius: 25px !default;
+$wii-text-color: #444444 !default;
+
+// --- METALIC BUTTON ---
+$mt-color-1: #7dd5ee !default;
+$mt-color-2: #50b0d0 !default;
+$mt-color-3: #379bbf !default;
+$mt-color-4: #0b77a2 !default;
+
+$mt-border-top: #f1fafa !default;
+$mt-border-mid: #bec1c3 !default;
+$mt-border-bottom: #736d71 !default;
+
+$mt-shadow: #000000 !default;
+$mt-inner-op: 0.7 !default;
+$mt-outer-op: 0.5 !default;
+
+$mt-width: 200px !default;
+$mt-height: 60px !default;
+$mt-radius: 30px !default;
+$mt-border-size: 8px !default;
+$mt-text-color: #ffffff !default;
+
+// --- MAIN ---
+$bg-blue: #2a7b9b !default;
+$bg-green: #57c785 !default;
+$bg-yellow: #eddd53 !default;
+$main-h1-color: #ffffff !default;
+
+// --- WINDOW ---
+$win-blue-1: #5591ce !default;
+$win-blue-2: #0d61ba !default;
+$win-blue-3: #3780cb !default;
+$win-blue-4: #166ac1 !default;
+$win-blue-5: #66a0d9 !default;
+
+$win-border: #000;
+$win-glow: #ecfaff !default;
+$win-content-bg: #d3e2e9 !default;
+$win-border-grey: #6a6a6a !default;
+
+$win-max-width: 1000px !default;
+$win-min-width: 300px !default;
+$win-min-height: 700px !default;
+$win-mobile-height: 700px !default;
+
+// --- BUTTONS DESCRIPTION ---
+$bw-bg-color: #e0ebf0 !default;
+$bw-h2-color: #669966 !default;
+$bw-border-top: #ffffff !default;
+$bw-p-color: #666666 !default;
+$bw-strong-color: #2a7b9b !default;
+
+// --- SCROLL ---
+$sc-width: 18px !default;
+$sc-track-bg: #f2f8fd !default;
+$sc-border: #9b9b9b !default;
+$sc-light: #f4fefe !default;
+$sc-dark: #b9ccdd !default;
+$sc-shadow: #ffffff !default;
+
+// --- BUTTONS WINDOW ---
+$bws-height: 20px !default;
+$bws-gap: 1px !default;
+$bws-icon-size: 10px !default;
+
+$bws-shadow-glow: #ecfaff !default;
+$bws-shadow-dark: #000000 !default;
+
+$bws-blue-light: #96aec9 !default;
+$bws-blue-dark: #557aa4 !default;
+
+$bws-red-light: #cc9493 !default;
+$bws-red-dark: #b54538 !default;
+
+$bws-radius: 3px !default;
+
+@mixin flexCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+@mixin hoverAndActive($hover, $active) {
+  transition: filter 0.2s ease;
+
+  &:hover {
+    filter: brightness($hover);
+  }
+
+  &:active {
+    filter: brightness($active);
+  }
+}
+
+@mixin hoverAndActiveTranslate($hover, $active) {
+  transition: filter 0.2s ease;
+
+  &:hover {
+    filter: brightness($hover);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    filter: brightness($active);
+    transform: translateY(0);
+  }
+}

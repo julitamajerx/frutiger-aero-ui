@@ -1,0 +1,63 @@
+@use "./variables" as *;
+
+// --- STYLES CORE ---
+%metalic-core {
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  min-width: $mt-width;
+  height: $mt-height;
+  padding: 0 30px;
+  border-radius: $mt-radius;
+  border: $mt-border-size solid transparent;
+  cursor: pointer;
+
+  color: $mt-text-color;
+  font-weight: 500;
+  font-size: 1.2rem;
+  text-shadow: 0px 0px 5px $mt-shadow;
+
+  background:
+    linear-gradient(
+        180deg,
+        $mt-color-1 0%,
+        $mt-color-2 45%,
+        $mt-color-3 53%,
+        $mt-color-4 100%
+      )
+      padding-box,
+    linear-gradient(
+        180deg,
+        $mt-border-top 0%,
+        $mt-border-mid 55%,
+        $mt-border-bottom 100%
+      )
+      border-box;
+
+  box-shadow:
+    0px 4px 7px 2px rgba($mt-shadow, $mt-inner-op),
+    inset 0 0 5px rgba($mt-shadow, $mt-outer-op);
+
+  @include hoverAndActiveTranslate(1.15, 0.9);
+}
+
+// --- SIZE ---
+.metalic-button-standard {
+  @extend %metalic-core;
+}
+
+.metalic-button-small {
+  @extend %metalic-core;
+  width: 150px;
+  height: 45px;
+  font-size: 1rem;
+  border-width: 5px;
+}
+
+.metalic-button-large {
+  @extend %metalic-core;
+  width: 250px;
+  height: 80px;
+  font-size: 1.6rem;
+  border-radius: 40px;
+}
