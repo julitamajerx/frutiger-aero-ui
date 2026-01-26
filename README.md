@@ -1,11 +1,11 @@
 # Frutiger Areo UI
 
-Głównym celem było odwzorowanie złożonych efektów wizualnych z lat 2000. (takich jak szkło, metal, połysk czy tekstury węglowe) przy użyciu wyłącznie czystego kodu CSS/SASS, bez nadużywania plików graficznych. Wybrana estetyka służyła zmierzeniu się z odtworzeniem skomplikowanych tekstur i kształtów, wykraczających poza wszechobecny dzisiaj flat design.
+Głównym celem było odwzorowanie złożonych efektów wizualnych z lat 2000. (takich jak szkło, metal, połysk czy tekstury węglowe) przy użyciu wyłącznie czystego kodu CSS/SCSS, bez nadużywania plików graficznych. Wybrana estetyka służyła zmierzeniu się z odtworzeniem skomplikowanych tekstur i kształtów, wykraczających poza wszechobecny dzisiaj flat design.
 
 Kluczowe elementy projektu: 
 - Organizacja stylów w SCSS: Projekt został podzielony na **moduły**, co ułatwia zarządzanie kodem. Do automatyzacji pracy wykorzystałam **Watch SCSS** oraz **Live Server**, co pozwalało na bieżący podgląd zmian.
 
-- Efektywne wykorzystanie SASS:
+- Wykorzystanie SCSS:
 
   - Zmienne (**$variables**): Wszystkie kluczowe wartości (kolory, cienie, border radius) posiadają swoje zmienne, co pozwala na błyskawiczną podmianę motywu w całym projekcie.
 
@@ -19,7 +19,7 @@ Kluczowe elementy projektu:
 
 ### Co wynioslam z projektu?
 
-Dzięki wybranemu stylowi mogłam znacząco pogłębić wiedzę z zakresu SASS oraz zaawansowanego stylowania w CSS. Projekt pozwolił mi w praktyce przetestować:
+Dzięki wybranemu stylowi mogłam znacząco pogłębić wiedzę z zakresu SCSS oraz zaawansowanego stylowania w CSS. Projekt pozwolił mi w praktyce przetestować:
 
 - Wielowarstwowe cienie: Łączenie box-shadow (zarówno wewnętrznych inset, jak i zewnętrznych), aby uzyskać efekt głębi i trójwymiarowości.
 
